@@ -1,7 +1,7 @@
 <div align="center">
   <img src="docs/images/logo.png" alt="Ehsaas F1 HUD Logo" width="160" />
   <h1>Ehsaas F1 HUD — Community Beta 🏎️</h1>
-  <p><strong>Turn your Android phone into a low-latency Formula 1 steering wheel, glass gamepad &amp; live telemetry HUD for F1 2020–2025.</strong></p>
+  <p><strong>Turn your Android phone into a Formula 1 steering wheel, glass gamepad &amp; live telemetry HUD for F1 2020–2025.</strong></p>
 
   <p>
     <a href="https://github.com/aditya-pilania/Ehsaas-F1-HUD-BETA/releases">
@@ -14,7 +14,7 @@
 
 ---
 
-**Ehsaas F1 HUD** turns your Android phone into a responsive Formula 1 steering wheel, button-steer cockpit, and wireless Xbox 360 menu gamepad over local Wi-Fi—featuring a **3D waving OLED black theme**, **34-segment progressive RPM shift lights**, **hydraulic-decay Brake & Throttle pedals**, **QR instant pairing**, **multi-controller support (P1–P4)**, and native **F1 2020–2025 UDP telemetry**.
+**Ehsaas F1 HUD** turns your Android phone into a low-latency Formula 1 steering wheel, thumb-pad cockpit, and full wireless Xbox 360 gamepad over local Wi-Fi—featuring a **3D waving OLED black grid**, **dark-red racing glass UI**, **water-droplet tap ripples**, **34-segment progressive RPM shift lights**, **hydraulic-decay Brake & Throttle pedals**, **QR instant pairing**, **multi-controller support (P1–P4)**, and native **F1 2020–2025 UDP telemetry**.
 
 ## Showcase
 
@@ -49,6 +49,18 @@
 
 ---
 
+## Available For
+
+| Platform / Game | Telemetry | Wheel / Pedals / Gamepad | Notes |
+|---|---|---|---|
+| **F1 2020 – F1 2025** | Full Live HUD | Yes | Auto-detects game year (`2020`–`2025`) and displays active title in-app |
+| **Other PC Racing Games** *(Assetto Corsa, ACC, Forza, iRacing, Dirt, etc.)* | Standby | Yes | Works as a standard virtual Xbox 360 (XInput) controller via ViGEmBus |
+| **Android** *(Phone / Tablet)* | — | Yes | Standalone APK (`Ehsaas-F1-Wheel.apk`) |
+| **Windows 10 / 11 PC** | — | Yes | Standalone `Ehsaas-F1-Bridge.exe` + ViGEmBus |
+| **Local Split-Screen** | Shared | Up to **4 Players (`P1–P4`)** | Connect multiple phones on the same Wi-Fi simultaneously |
+
+---
+
 ## Downloads
 
 **[Download the latest beta release](https://github.com/aditya-pilania/Ehsaas-F1-HUD-BETA/releases)**
@@ -63,7 +75,7 @@ Each release contains:
 - Windows 10/11 PC
 - Android phone
 - Both devices connected to the **same trusted Wi-Fi network**
-- **F1 2020 – F1 2025**
+- **F1 2020 – F1 2025** (or any XInput-compatible PC racing game for controls)
 - [**ViGEmBus Driver**](https://github.com/nefarius/ViGEmBus/releases) installed on Windows (for virtual Xbox 360 controller input)
 
 ---
@@ -76,13 +88,13 @@ Download and install the driver from the [official ViGEmBus releases](https://gi
 ### 2. Start the Windows Bridge
 1. Download `Ehsaas-F1-Bridge.exe` from the [latest beta release](https://github.com/aditya-pilania/Ehsaas-F1-HUD-BETA/releases).
 2. Double-click to run it *(if Windows SmartScreen prompts "Windows protected your PC", click **More info → Run anyway**)*.
-3. Note the **PC IP** and **4-digit Pairing PIN** printed in the console window.
+3. A **QR code**, **PC IP**, and persistent **4-digit Pairing PIN** appear in the console window.
 4. Keep the bridge running while playing.
 
 ### 3. Install the Android App
 1. Download `Ehsaas-F1-Wheel.apk` from the same release.
 2. Open the APK on your phone and allow installation if prompted.
-3. Launch **Ehsaas F1 Wheel**.
+3. Launch **Ehsaas F1**.
 
 ### 4. Enable UDP Telemetry in Your F1 Game (`F1 2020 – F1 2025`)
 In **Settings → Telemetry Settings**, use:
@@ -97,51 +109,41 @@ In **Settings → Telemetry Settings**, use:
 
 ### 5. Connect &amp; Race
 1. Connect your phone and PC to the **same Wi-Fi network**.
-2. Tap **SCAN OR EDIT** on the Cockpit Menu to scan the console QR code (or enter your **PC IP** and **4-digit PIN** in **CALIBRATION &amp; UDP** → **TEST LINK**).
-3. Pick **Tilt Steering** or **Button Controls**, tap **ZERO GYRO**, then hit **LAUNCH COCKPIT**.
+2. Tap **SCAN OR EDIT** on the Cockpit Menu to scan the console QR code (or enter your **PC IP** and **4-digit PIN** in **CALIBRATION &amp; UDP** → **TEST LINK**). Once paired, your phone auto-reconnects on future launches.
+3. Pick **Tilt Steering** or **Button Controls**, toggle **CASUAL** / **PRO** HUD, tap **ZERO GYRO** while holding the phone comfortably, then hit **LAUNCH COCKPIT**.
 
 ---
 
 ## Controller Mapping (Virtual Xbox 360)
 
-| HUD Control / Button | Xbox 360 Input |
-|---|---|
-| Steering (Tilt / ◀ ▶) | Left Stick (`Left X`) |
-| `GAS` (0–100%) | Right Trigger (`RT`) |
-| `BRK` (0–100%) | Left Trigger (`LT`) |
-| `UP ▶` (Gear Up) / `ACK` | `A` |
-| `◀ DN` (Gear Down) | `X` |
-| `DRS` / `PIT` | `Y` |
-| `MFD` | `B` |
-| `OVT` / `K1` / `OT` / `HPP` / `SOC` | `LB` |
-| `RADIO` / `DAS` / `SLOW` | `RB` |
-| `NEUTRAL` | `LS` (Left Stick Click) |
-| `BBAL` / `DIFF` (`-` / `+`) | `D-Pad Left` / `D-Pad Right` |
-| `TYRE` / `GRIP` rotary | `D-Pad Down` |
+| HUD Control / Button | Xbox 360 Input | F1 Action |
+|---|---|---|
+| Steering (Tilt / `LEFT` `RIGHT`) | Left Stick (`Left X`) | Steering |
+| `Throttle` / `Gas` (0–100%) | Right Trigger (`RT`) | Throttle |
+| `Brake` / `Brk` (0–100%) | Left Trigger (`LT`) | Brake |
+| `GEAR +` / `ACK` | `A` | Gear Up / Confirm Pit Ack |
+| `GEAR -` | `X` | Gear Down |
+| `DRS` / `PIT` | `Y` | Activate DRS / Pit Limiter |
+| `OVERTAKE` (`Ready` ↔ `Active`) | `LB` | Toggle Overtake / ERS Boost |
+| `BBAL` / `DIFF` (`−` / `+`) | `D-Pad Left` / `D-Pad Right` | Adjust Brake Bias / Differential |
+| `ERS` / `STRAT` | `D-Pad Up` | Cycle ERS Deploy / Fuel Mix |
+| **Glass Gamepad** (`LS`, `RS`, `LT/RT`, `LB/RB`, `D-Pad`, `A/B/X/Y`, `View/Menu`) | Full Xbox 360 Pad | Game Menus, Photo Mode &amp; Split-Screen |
 
 ---
 
-## Compatibility
-
-| Game | Status |
-|---|---|
-| F1 2020 | Supported (UDP Format `2020`) |
-| F1 2022 | Beta support (UDP Format `2022`) |
-| Other racing games | Not currently supported |
-
 ## Troubleshooting
 
-- **Phone cannot connect:** Confirm both devices are on the same Wi-Fi, double-check the PC IP and 4-digit PIN, and allow `Ehsaas-F1-Bridge.exe` through Windows Firewall on your private network.
-- **No telemetry appears:** Confirm UDP Telemetry is `On` (`127.0.0.1`, port `20777`, `60Hz`, format `2020` or `2022`) and you are on track.
-- **No controller input:** Confirm ViGEmBus is installed and Windows detects the virtual Xbox 360 controller.
+- **Phone cannot connect:** Confirm both devices are on the same Wi-Fi, rescan the QR code or verify the PC IP and 4-digit PIN, and allow `Ehsaas-F1-Bridge.exe` through Windows Firewall on your private network.
+- **No telemetry appears:** Confirm UDP Telemetry is `On` (`127.0.0.1`, port `20777`, `60Hz`, format `2020`–`2025`) and you are on track.
+- **No controller input:** Confirm ViGEmBus is installed and Windows detects the virtual Xbox 360 controller (`[ViGEm] Virtual Xbox 360 Controller P1 connected` in console).
 
 ## Report Bugs
 
-Open an [Issue](https://github.com/aditya-pilania/Ehsaas-F1-HUD-BETA/issues) with your game version (`F1 2020` / `F1 2022`), Windows version, Android phone/OS, and steps to reproduce.
+Open an [Issue](https://github.com/aditya-pilania/Ehsaas-F1-HUD-BETA/issues) with your game version (`F1 2020 – F1 2025`), Windows version, Android phone/OS, and steps to reproduce.
 
 ## Network &amp; Privacy Notice
 
-The beta communicates over your local Wi-Fi network using a 4-digit pairing PIN and does not require an online account. Use it only on a trusted private network and do not expose its ports to the public internet.
+Ehsaas F1 HUD communicates strictly over your local Wi-Fi network using a 4-digit pairing PIN and does not require an online account or cloud server. Use it only on a trusted private network and do not expose its ports to the public internet.
 
 ## Disclaimer
 
