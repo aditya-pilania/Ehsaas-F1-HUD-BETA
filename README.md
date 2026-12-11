@@ -1,20 +1,20 @@
 <div align="center">
-  <img src="docs/images/logo.png" alt="Ehsaas F1 HUD Logo" width="120" />
+  <img src="docs/images/logo.png" alt="Ehsaas F1 HUD Logo" width="160" />
   <h1>Ehsaas F1 HUD — Community Beta 🏎️</h1>
-  <p><strong>Turn your Android phone into a Formula 1 steering wheel &amp; live telemetry HUD for F1 2020 &amp; F1 2022.</strong></p>
+  <p><strong>Turn your Android phone into a low-latency Formula 1 steering wheel, glass gamepad &amp; live telemetry HUD for F1 2020–2025.</strong></p>
 
   <p>
     <a href="https://github.com/aditya-pilania/Ehsaas-F1-HUD-BETA/releases">
-      <img src="https://img.shields.io/github/v/release/aditya-pilania/Ehsaas-F1-HUD-BETA?include_prereleases&color=00D2BE&label=Download%20Beta&style=for-the-badge" alt="Latest Beta Release" />
+      <img src="https://img.shields.io/github/v/release/aditya-pilania/Ehsaas-F1-HUD-BETA?include_prereleases&color=E10600&label=Download%20Beta&style=for-the-badge" alt="Latest Beta Release" />
     </a>
-    <img src="https://img.shields.io/badge/Games-F1%202020%20%7C%20F1%202022-E10600?style=for-the-badge" alt="F1 2020 & F1 2022" />
+    <img src="https://img.shields.io/badge/Games-F1%202020%E2%80%932025-191C21?style=for-the-badge" alt="F1 2020 to F1 2025" />
     <img src="https://img.shields.io/badge/Platform-Android%20%7C%20Windows-191C21?style=for-the-badge" alt="Platforms" />
   </p>
 </div>
 
 ---
 
-**Ehsaas F1 HUD** turns your Android phone into a low-latency Formula 1 steering wheel with a 15-LED RPM shift bar, live F1 2020 / F1 2022 telemetry (track, weather, DRS availability, tyre temps &amp; compound, ERS, fuel, delta, FIA flags), and precision gravity-roll tilt or thumb-pad steering—no expensive wheel base required.
+**Ehsaas F1 HUD** turns your Android phone into a responsive Formula 1 steering wheel, button-steer cockpit, and wireless Xbox 360 menu gamepad over local Wi-Fi—featuring a **3D waving OLED black theme**, **34-segment progressive RPM shift lights**, **hydraulic-decay Brake & Throttle pedals**, **QR instant pairing**, **multi-controller support (P1–P4)**, and native **F1 2020–2025 UDP telemetry**.
 
 ## Showcase
 
@@ -22,31 +22,27 @@
   <tr>
     <td width="50%" align="center">
       <img src="docs/images/screen-menu.png" alt="Cockpit Menu" width="100%" /><br />
-      <sub><strong>Cockpit Menu</strong> — Team Wheel &amp; Input Mode Selector</sub>
+      <sub><strong>Cockpit Menu</strong> — Auto-detected F1 Version, QR Pairing, Input Mode &amp; Bridge Status</sub>
     </td>
     <td width="50%" align="center">
       <img src="docs/images/screen-calibration.png" alt="Calibration &amp; UDP Settings" width="100%" /><br />
-      <sub><strong>Calibration &amp; UDP</strong> — Gyro Lock, Deadzone, Sensitivity, MPH/KMH &amp; Bridge IP</sub>
+      <sub><strong>Calibration &amp; UDP</strong> — Gyro Lock (90°–360°), Deadzone, Sensitivity, Casual/Pro, MPH/KMH &amp; PIN</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="docs/images/screen-w11.png" alt="Mercedes-AMG W11 Steering Wheel" width="100%" /><br />
-      <sub><strong>Mercedes-AMG W11</strong> — Petronas Teal Tilt Steering HUD</sub>
-    </td>
-    <td width="50%" align="center">
-      <img src="docs/images/screen-sf1000.png" alt="Ferrari SF1000 Steering Wheel" width="100%" /><br />
-      <sub><strong>Ferrari SF1000</strong> — Racing Crimson Tilt Steering HUD</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <img src="docs/images/screen-mcl35.png" alt="McLaren MCL35 Steering Wheel" width="100%" /><br />
-      <sub><strong>McLaren MCL35</strong> — Papaya Amber &amp; Blue Tilt Steering HUD</sub>
+      <img src="docs/images/screen-wheel.png" alt="Ehsaas F1 Tilt Wheel HUD" width="100%" /><br />
+      <sub><strong>Tilt Wheel HUD</strong> — 34-LED Shift Arc, Hydraulic Brake/Throttle Pedals, Casual/Pro Toggle</sub>
     </td>
     <td width="50%" align="center">
       <img src="docs/images/screen-buttons.png" alt="Button Controls HUD" width="100%" /><br />
-      <sub><strong>Button Controls HUD</strong> — Left/Right Thumb Steering Pads</sub>
+      <sub><strong>Button Controls HUD</strong> — Ergonomic Left/Right Thumb Steering Pads &amp; Side-by-Side Pedals</sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="docs/images/screen-gamepad.png" alt="Glass Gamepad Controller" width="75%" /><br />
+      <sub><strong>Glass Gamepad</strong> — Full Virtual Xbox 360 Controller (Dual Sticks, Triggers, Bumpers, D-Pad &amp; Face Buttons)</sub>
     </td>
   </tr>
 </table>
@@ -67,7 +63,7 @@ Each release contains:
 - Windows 10/11 PC
 - Android phone
 - Both devices connected to the **same trusted Wi-Fi network**
-- **F1 2020** or **F1 2022**
+- **F1 2020 – F1 2025**
 - [**ViGEmBus Driver**](https://github.com/nefarius/ViGEmBus/releases) installed on Windows (for virtual Xbox 360 controller input)
 
 ---
@@ -88,7 +84,7 @@ Download and install the driver from the [official ViGEmBus releases](https://gi
 2. Open the APK on your phone and allow installation if prompted.
 3. Launch **Ehsaas F1 Wheel**.
 
-### 4. Enable UDP Telemetry in F1 2020 / F1 2022
+### 4. Enable UDP Telemetry in Your F1 Game (`F1 2020 – F1 2025`)
 In **Settings → Telemetry Settings**, use:
 
 | Setting | Value |
@@ -97,12 +93,12 @@ In **Settings → Telemetry Settings**, use:
 | UDP IP Address | `127.0.0.1` |
 | UDP Port | `20777` |
 | UDP Send Rate | `60Hz` |
-| UDP Format | `2020` (for F1 2020) or `2022` (for F1 2022) |
+| UDP Format | Native game year (`2020`–`2025`, auto-detected by the bridge) |
 
 ### 5. Connect &amp; Race
 1. Connect your phone and PC to the **same Wi-Fi network**.
-2. Open **CALIBRATION &amp; UDP** in the phone app → enter your **PC IP** and **4-digit PIN** → tap **TEST LINK** (`PING XMS • OK`).
-3. Pick **KM/H or MPH**, **Lock Angle** (`120°` recommended), tap **ZERO GYRO** while holding the phone comfortably, then hit **LAUNCH COCKPIT**.
+2. Tap **SCAN OR EDIT** on the Cockpit Menu to scan the console QR code (or enter your **PC IP** and **4-digit PIN** in **CALIBRATION &amp; UDP** → **TEST LINK**).
+3. Pick **Tilt Steering** or **Button Controls**, tap **ZERO GYRO**, then hit **LAUNCH COCKPIT**.
 
 ---
 
